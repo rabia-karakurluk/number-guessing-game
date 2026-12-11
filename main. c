@@ -1,0 +1,37 @@
+#include <stdio.h>
+#include <stdlib.h>
+#include <time.h>
+int main(void) {
+     srand((unsigned)  time(NULL)) ;
+     int tahmin = rand() %100 + 1;
+     int sayı = rand();
+     char tekrar = 'e' ;
+     char bitir = 'h' ;
+      
+     while(1) {
+     baslangıc:
+     printf("1-100 arası bir tam sayı giriniz\n");
+     scanf("%d",&sayı);
+     
+     if(sayı > tahmin ) {
+     printf("çok büyük\n");
+     }
+     else if(sayı < tahmin) {
+     printf("cok küçük\n") ;
+     }
+     else {
+     printf("doğru\n");
+     
+    printf("Tekrar? (e/h): ");
+    scanf(" %c", &tekrar);
+    scanf("%c",&bitir);
+
+    if (tekrar == 'e') {
+    system("clear");
+   goto baslangıc;
+    }
+    return 0;
+         
+     }
+     }
+     }
