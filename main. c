@@ -10,7 +10,7 @@ int main(void) {
       
      while(1) {
      baslangıc:
-     printf("1-100 arası bir tam sayı giriniz\n");
+     printf("1 ile 100 arası bir tam sayı giriniz\n");
      scanf("%d",&sayı);
      
      if(sayı > tahmin ) {
